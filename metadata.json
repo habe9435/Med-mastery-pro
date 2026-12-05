@@ -1,0 +1,6 @@
+{
+  "name": "Med Mastery Pro",
+  "description": "Unified clinical mastery platform for USMLE Step 3, ERMP 2027, NEET-PG, INI-CET, and FMGE featuring the 5-phase OnCourse Explanation Engine, 13-notebook knowledge hub, third-order vignettes, two-track Anki cards, and Gemini AI Socratic tutor with Search Grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

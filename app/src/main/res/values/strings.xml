@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Med Mastery Pro</string>
+    <string name="nav_dashboard">Command</string>
+    <string name="nav_notebooks">Notebooks</string>
+    <string name="nav_qbank">OnCourse</string>
+    <string name="nav_tutor">Tutor</string>
+    <string name="nav_anki">Anki</string>
+    <string name="audit_banner_warning">UNVERIFIED TRANSCRIPT — VERIFY DOSES &amp; CUTOFFS AGAINST PRIMARY GUIDELINES</string>
+    <string name="cd_hero_banner">Clinical command center diagnostic telemetry illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_send_message">Send message to Socratic tutor</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_share">Share exported cards</string>
+    <string name="cd_bookmark">Bookmark study note</string>
+    <string name="cd_add_transcript">Ingest and clean playlist transcript</string>
+    <string name="cd_generate_vignette">Generate third-order vignette with AI</string>
+</resources>
